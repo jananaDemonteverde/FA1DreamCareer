@@ -1,0 +1,62 @@
+* {
+    font-family: 'Almarai';
+}
+body {
+    background-color: aliceblue;
+}
+
+.wrapper {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+#morning  {
+    padding: 5px;
+}
+
+nav {
+    float: right;
+    width: 250px;
+    margin-left: 20px;
+    border: solid rgb(35, 33, 87) 2px;
+    background-color: rgb(204, 246, 255);
+    padding: 10px;
+}
+
+a:hover {
+    background-color: #f8f5ff;
+}
+a:visited {
+    color: rgb(83, 6, 12);
+}
+
+#footer-text {
+    text-align: center;
+    color: rgb(255, 248, 238);
+    font-family: 'Alexandria';
+}
+
+footer {
+    background-color: rgb(20, 20, 157);
+    padding: 10px;
+}
+
+#tagline, h1 {
+    text-align: center;
+    color: rgb(255, 248, 238);
+}
+
+h1 {
+    font-size: x-large;
+    font-family: 'Alexandria';
+}
+#tagline {
+    font-size: large;
+    font-family: 'Alexandria';
+}
+header {
+    background-color: rgb(20, 20, 157);
+    padding: 10px;
+    margin-bottom: 30px;
+}
